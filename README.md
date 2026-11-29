@@ -119,7 +119,14 @@
 <br/><br/>
 
 <!-- GitHub Activity Graph -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PriyadharshiniK06&bg_color=ffffff&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=My%20GitHub%20Activity" alt="GitHub Activity Graph"/>
+
+<!-- GitHub Profile Activity -->
+<img
+  width="100%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PriyadharshiniK06&theme=default"
+  alt="Priyadharshini's GitHub Profile Activity"
+/>
+
 
 </div>
 
